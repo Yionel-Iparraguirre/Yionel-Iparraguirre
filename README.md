@@ -8,7 +8,7 @@ Ingeniería de Sistemas e Informática — Universidad Nacional del Santa (2026)
 Nuevo Chimbote, Áncash, Perú · Disponible para modalidad Híbrida
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jerik_Yionel_Iparraguirre-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jerik-yionel-iparraguirre-ferr%C3%A9-b60b6830b/)
-[![Email](https://img.shields.io/badge/Email-yhonel.iparraguirre%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yhonel.iparraguirre@gmail.com)
+[![Email](https://img.shields.io/badge/Email-yhonel.iparraguirre%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yionel.iparraguirre@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B51_902_808_517-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/51902808517)
 
 </div>
@@ -94,5 +94,5 @@ Desarrollador de software enfocado en construir **aplicaciones web modernas, arq
 Abierto a oportunidades como **Frontend Developer**, **Full-Stack Developer** o **Workflow & Automation Developer** (modalidad híbrida / proyectos de alto impacto).
 
 - **LinkedIn:** [Jerik Yionel Iparraguirre Ferré](https://www.linkedin.com/in/jerik-yionel-iparraguirre-ferr%C3%A9-b60b6830b/)
-- **Correo:** `yhonel.iparraguirre@gmail.com`
+- **Correo:** `yionel.iparraguirre@gmail.com`
 - **WhatsApp:** [+51 902 808 517](https://wa.me/51902808517)
