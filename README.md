@@ -7,6 +7,7 @@
 Ingeniería de Sistemas e Informática — Universidad Nacional del Santa (2026)  
 Nuevo Chimbote, Áncash, Perú · Disponible para modalidad Híbrida
 
+[![Portafolio Web](https://img.shields.io/badge/Portafolio_Web-jerik--portfolio.vercel.app-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://jerik-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jerik_Yionel_Iparraguirre-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jerik-yionel-iparraguirre-ferr%C3%A9-b60b6830b/)
 [![Email](https://img.shields.io/badge/Email-yhonel.iparraguirre%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yionel.iparraguirre@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B51_902_808_517-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/51902808517)
@@ -81,6 +82,7 @@ Desarrollador de software enfocado en construir **aplicaciones web modernas, arq
 
 ## Repositorios Públicos Destacados
 
+- **[jerik-portfolio](https://github.com/Yionel-Iparraguirre/jerik-portfolio)** — Mi portafolio web profesional bilingüe (ES/EN) desplegado en [jerik-portfolio.vercel.app](https://jerik-portfolio.vercel.app) (Next.js, TypeScript, Tailwind v4, Framer Motion).
 - **[hazlo_web](https://github.com/Yionel-Iparraguirre/hazlo_web)** — Landing y portal web de presentación para la plataforma hiperlocal de empleo **HAZLO** (desplegado en Vercel).
 - **[CIMEM_PAGINA_WEB_V01_2026](https://github.com/Yionel-Iparraguirre/CIMEM_PAGINA_WEB_V01_2026)** — Portal web institucional para el CIMEM orientado a servicios, horarios y proyectos (`SCSS`, `HTML5`, `JavaScript`).
 - **[UNAC_PAGINA_POSGRADO_V01](https://github.com/Yionel-Iparraguirre/UNAC_PAGINA_POSGRADO_V01)** — Rediseño web de la Unidad de Posgrado (UPG FIME – UNAC) con programas, cronograma y flujo de admisión.
